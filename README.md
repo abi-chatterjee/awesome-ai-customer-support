@@ -4,7 +4,7 @@ A curated directory of AI support agents, help-desk copilots and support-automat
 
 ## 📑 Table of Contents
 
-- [AI Support Agents (7)](#ai-support-agents)
+- [AI Support Agents (8)](#ai-support-agents)
 - [Chatbot Builders (7)](#chatbot-builders)
 - [Help-Desk AI Add-ons (7)](#help-desk-ai-add-ons)
 - [Open Source (1)](#open-source)
@@ -21,6 +21,7 @@ A curated directory of AI support agents, help-desk copilots and support-automat
 - [Intercom Fin](https://www.intercom.com/) - Intercom Fin is an AI chatbot powered by OpenAI models that resolves customer queries using support content. It integrates with the Intercom customer service platform and can hand off to human agents. ([Read more](/details/intercom-fin.md)) `AI-Powered` `Paid` `Enterprise` `API` `Customer Support`
 - [Siena AI](https://www.siena.ai/) - Siena AI is an autonomous customer service platform that combines AI agents with workflow automation to resolve support tickets across email, chat, and social channels. ([Read more](/details/siena-ai.md)) `AI-Powered` `Paid` `Enterprise` `API`
 - [Sierra](https://www.sierra.ai/) - Sierra is a conversational AI platform for customer support that enables companies to deploy AI agents capable of taking actions and resolving issues beyond simple FAQ responses. ([Read more](/details/sierra.md)) `AI-Powered` `Paid` `Enterprise` `API`
+- [Kai](https://tellkai.com/) - Kai is a customer support AI by Gritsa that handles inbound email, chat and voice conversations with one context from start to finish, with integrations for Shopify, WooCommerce and Wix stores. ([Read more](/details/kai.md)) `AI-Powered` `Free Trial` `Paid` `API` `Ecommerce`
 
 ## Chatbot Builders
 
